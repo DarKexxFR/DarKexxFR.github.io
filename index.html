@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reda Dahmouni — Élève-ingénieur en informatique</title>
-<meta name="description" content="Portfolio de Reda Dahmouni, élève-ingénieur à l'EPITA : systèmes, compilation, web full-stack et jeux, dont Last Pulse, jouable en ligne.">
+<meta name="description" content="Portfolio de Reda Dahmouni, élève-ingénieur à l'EPITA : systèmes, compilation, web full-stack et jeux, dont Last Pulse et Vexto, utilisables en ligne.">
 <meta name="theme-color" content="#121212">
 <meta property="og:title" content="Reda Dahmouni — Élève-ingénieur en informatique">
-<meta property="og:description" content="Systèmes, compilation, web full-stack et jeux. Jouez à Last Pulse depuis le portfolio.">
+<meta property="og:description" content="Systèmes, compilation, web full-stack et jeux. Jouez à Last Pulse et essayez Vexto depuis le portfolio.">
 <meta property="og:image" content="https://darkexxfr.github.io/img/last-pulse-partie.jpg">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,6 +27,7 @@
       <button class="theme" type="button" aria-label="Changer de thème" title="Changer de thème">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 0 18V3z"/><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
       </button>
+      <a class="nav-app" href="https://darkexxfr.github.io/Vexto/" target="_blank" rel="noopener">Vexto ↗</a>
       <a class="nav-play" href="https://last-pulse.com" target="_blank" rel="noopener">▶ Jouer</a>
     </nav>
   </div>
@@ -39,6 +40,7 @@
   <p>Élève-ingénieur en informatique à l'EPITA (promo 2028). Compilateurs, shells, programmation parallèle, applications full-stack et jeux : j'aime comprendre chaque couche d'un système et livrer du code testé, lisible et performant.</p>
   <div class="cta">
     <a class="btn-play" href="https://last-pulse.com" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>Jouer à Last Pulse</a>
+    <a class="btn-play btn-green" href="https://darkexxfr.github.io/Vexto/" target="_blank" rel="noopener">Ouvrir Vexto <span aria-hidden="true">↗</span></a>
     <a class="btn-ghost" href="#projets">Voir les projets</a>
   </div>
   <div class="links">
@@ -52,7 +54,7 @@
   <div class="grid">
     <h2>À propos</h2>
     <div class="prose">
-      <p>Passé par un bac STI2D puis une prépa TSI, j'ai rejoint le cycle ingénieur de l'EPITA en 2025. La prépa m'a donné une rigueur analytique que j'applique aujourd'hui à des projets techniques exigeants : un compilateur, un interpréteur de commandes POSIX, des structures de données concurrentes, une application en production.</p>
+      <p>Passé par un bac STI2D puis une prépa TSI, j'ai rejoint le cycle ingénieur de l'EPITA en 2025. La prépa m'a donné une rigueur analytique que j'applique aujourd'hui à des projets techniques exigeants : un compilateur, un interpréteur de commandes POSIX, des structures de données concurrentes, une application en production (<a href="https://darkexxfr.github.io/Vexto/" target="_blank" rel="noopener">Vexto</a>).</p>
       <p>Je suis autant à l'aise en C, C++ et assembleur x86-64 qu'en TypeScript et React. J'intègre l'IA et l'automatisation dans ma façon de travailler pour aller plus vite sur l'analyse d'architecture, les tests et la génération de code, sans sacrifier la qualité.</p>
       <p>En dehors des cours, je développe des jeux (dont <a href="https://last-pulse.com" target="_blank" rel="noopener">Last Pulse</a>, un roguelite en ligne, et un tower defense) et des outils, et je m'intéresse à l'e-sport, où j'ai appris à prendre des décisions rapides sous pression.</p>
     </div>
@@ -107,6 +109,50 @@
         </div>
       </article>
 
+      <article class="feature vexto" id="vexto">
+        <a class="feature-shot" href="https://darkexxfr.github.io/Vexto/" target="_blank" rel="noopener" aria-label="Ouvrir l'application Vexto">
+          <img src="img/vexto-2.jpg" width="1200" height="564" loading="lazy" decoding="async" alt="Vexto : trajet Paris–Marseille tracé sur la carte Mapbox">
+          <span class="play-badge" aria-hidden="true"><span class="arrow">↗</span></span>
+        </a>
+        <div class="feature-body">
+          <div class="feature-title">
+            <img src="img/vexto-logo.png" width="44" height="44" alt="">
+            <div>
+              <span class="kicker">Application en ligne · iOS, Android et web</span>
+              <h3>Vexto</h3>
+            </div>
+          </div>
+          <p>Application de mobilité bas-carbone développée de bout en bout : on compare ses trajets, on suit les transports en temps réel, on est guidé, et chaque kilo de CO₂ évité rapporte des points (1 point = 100 g) à échanger contre des récompenses.</p>
+          <ul class="facts">
+            <li><b>Trajets intelligents</b> : 5 modes comparés (voiture avec trafic, transports, vélo, trottinette, marche) avec durée, CO₂ et étiquettes « le plus rapide / le plus vert », selon la météo</li>
+            <li><b>Temps réel Île-de-France</b> : horaires RATP / IDFM, info trafic, Vélib' disponibles, itinéraires en transports avec heures de départ</li>
+            <li><b>Navigation guidée</b> virage par virage avec voix en français et recalcul automatique</li>
+            <li><b>Gamification anti-triche</b> : points vérifiés côté serveur via PostGIS, niveaux, séries, 16 succès, classements, défis de la semaine et une forêt qui pousse avec le CO₂ évité</li>
+            <li><b>Back-end Supabase</b> : Postgres + PostGIS, RLS, Edge Function de transport, CI (typecheck, tests) et déploiement web automatique</li>
+          </ul>
+          <div class="meta"><span class="tag solo">Projet solo</span><span class="stack">TypeScript · React Native (Expo) · Mapbox · Supabase / PostGIS · API IDFM PRIM</span></div>
+          <div class="feature-actions">
+            <a class="btn-play" href="https://darkexxfr.github.io/Vexto/" target="_blank" rel="noopener">Ouvrir l'app <span aria-hidden="true">↗</span></a>
+            <a class="btn-ghost" href="https://github.com/DarKexxFR/Vexto" target="_blank" rel="noopener">Voir le code</a>
+            <div class="link peek" id="peek-vexto">
+              <a href="#peek-vexto">Voir les images</a>
+              <div class="peek-pop" aria-hidden="true">
+                <div class="stage"></div>
+                <div class="cap"><span class="label"></span><div class="dots"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="shots">
+            <img src="img/vexto-1.jpg" loading="lazy" decoding="async" alt="Accueil : crédits carbone, CO₂ évité et rang">
+            <img src="img/vexto-2.jpg" loading="lazy" decoding="async" alt="Trajet Paris–Marseille tracé sur la carte Mapbox">
+            <img src="img/vexto-3.jpg" loading="lazy" decoding="async" alt="Comparaison des modes de transport, points et CO₂ évité">
+            <img src="img/vexto-4.jpg" loading="lazy" decoding="async" alt="Classement entre amis par crédits carbone">
+            <img src="img/vexto-5.jpg" loading="lazy" decoding="async" alt="Récompenses partenaires échangeables contre des points">
+            <img src="img/vexto-6.jpg" loading="lazy" decoding="async" alt="Profil : moyens de transport et groupes de trajet">
+          </div>
+        </div>
+      </article>
+
       <div class="group">
         <h3>Systèmes, compilation et parallélisme</h3>
 
@@ -152,30 +198,7 @@
       </div>
 
       <div class="group">
-        <h3>Web et full-stack</h3>
-
-        <div class="proj">
-          <div class="head"><h4>Vexto</h4><div class="meta"><span class="tag solo">Projet solo</span><span class="stack">TypeScript · React Native · Mapbox · Postgres 17 / PostGIS · Supabase</span></div></div>
-          <p>Application de mobilité bas-carbone développée de bout en bout : recherche d'itinéraire sur carte Mapbox, comparaison des modes de transport (voiture, transports en commun, vélo, trottinette, marche) avec durée, CO₂ émis et points gagnés, suivi GPS en temps réel et validation anti-triche des trajets via PostGIS. Gamification à double monnaie (score de classement et crédits échangeables contre des récompenses partenaires), classement entre amis, profil et groupes de trajet. Back-end Postgres 17 via Supabase, typage strict, intégration d'API tierces. Pitch deck complet.</p>
-          <div class="actions">
-          <div class="link"><a href="https://github.com/DarKexxFR/Vexto" target="_blank" rel="noopener">Voir le code</a></div>
-          <div class="link peek" id="peek-vexto">
-            <a href="#peek-vexto">Voir les images</a>
-            <div class="peek-pop" aria-hidden="true">
-              <div class="stage"></div>
-              <div class="cap"><span class="label"></span><div class="dots"></div></div>
-            </div>
-          </div>
-          </div>
-          <div class="shots">
-            <img src="img/vexto-1.jpg" loading="lazy" decoding="async" alt="Accueil : crédits carbone, CO₂ évité et rang">
-            <img src="img/vexto-2.jpg" loading="lazy" decoding="async" alt="Trajet Paris–Marseille tracé sur la carte Mapbox">
-            <img src="img/vexto-3.jpg" loading="lazy" decoding="async" alt="Comparaison des modes de transport, points et CO₂ évité">
-            <img src="img/vexto-4.jpg" loading="lazy" decoding="async" alt="Classement entre amis par crédits carbone">
-            <img src="img/vexto-5.jpg" loading="lazy" decoding="async" alt="Récompenses partenaires échangeables contre des points">
-            <img src="img/vexto-6.jpg" loading="lazy" decoding="async" alt="Profil : moyens de transport et groupes de trajet">
-          </div>
-        </div>
+        <h3>Automatisation et IA</h3>
 
         <div class="proj">
           <div class="head"><h4>Automatisations et IA</h4><div class="meta"><span class="tag solo">Projet solo</span><span class="stack">Python · API LLM</span></div></div>
